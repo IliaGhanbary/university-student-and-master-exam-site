@@ -1,0 +1,371 @@
+In file included from MY_HEADER_FILES/Student.h:3,
+                 from MY_HEADER_FILES/Academy.h:3,
+                 from MY_SOURCE_FILES/Academy.cpp:1:
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Master()’:
+MY_HEADER_FILES/Master.h:15:11: warning: ‘Master::exam_tail’ will be initialized after [-Wreorder]
+   15 |     Exam *exam_tail;
+      |           ^~~~~~~~~
+MY_HEADER_FILES/Master.h:8:10: warning:   ‘bool Master::loggedin’ [-Wreorder]
+    8 |     bool loggedin;
+      |          ^~~~~~~~
+MY_HEADER_FILES/Master.h:17:5: warning:   when initialized here [-Wreorder]
+   17 |     Master() : COURSE_COURSES(nullptr), course_count(0), exam_head(nullptr), exam_tail(nullptr), loggedin(false) {}
+      |     ^~~~~~
+In file included from MY_HEADER_FILES/Student.h:3,
+                 from MY_HEADER_FILES/Academy.h:3,
+                 from MY_HEADER_FILES/Commands.h:3,
+                 from MY_SOURCE_FILES/Commands.cpp:1:
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Master()’:
+MY_HEADER_FILES/Master.h:15:11: warning: ‘Master::exam_tail’ will be initialized after [-Wreorder]
+   15 |     Exam *exam_tail;
+      |           ^~~~~~~~~
+MY_HEADER_FILES/Master.h:8:10: warning:   ‘bool Master::loggedin’ [-Wreorder]
+    8 |     bool loggedin;
+      |          ^~~~~~~~
+MY_HEADER_FILES/Master.h:17:5: warning:   when initialized here [-Wreorder]
+   17 |     Master() : COURSE_COURSES(nullptr), course_count(0), exam_head(nullptr), exam_tail(nullptr), loggedin(false) {}
+      |     ^~~~~~
+In file included from MY_HEADER_FILES/Student.h:3,
+                 from MY_SOURCE_FILES/Student.cpp:1:
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Master()’:
+MY_HEADER_FILES/Master.h:15:11: warning: ‘Master::exam_tail’ will be initialized after [-Wreorder]
+   15 |     Exam *exam_tail;
+      |           ^~~~~~~~~
+MY_HEADER_FILES/Master.h:8:10: warning:   ‘bool Master::loggedin’ [-Wreorder]
+    8 |     bool loggedin;
+      |          ^~~~~~~~
+MY_HEADER_FILES/Master.h:17:5: warning:   when initialized here [-Wreorder]
+   17 |     Master() : COURSE_COURSES(nullptr), course_count(0), exam_head(nullptr), exam_tail(nullptr), loggedin(false) {}
+      |     ^~~~~~
+In file included from MY_HEADER_FILES/Student.h:3,
+                 from MY_HEADER_FILES/Academy.h:3,
+                 from MY_HEADER_FILES/Commands.h:3,
+                 from MY_SOURCE_FILES/project1.cpp:1:
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Master()’:
+MY_HEADER_FILES/Master.h:15:11: warning: ‘Master::exam_tail’ will be initialized after [-Wreorder]
+   15 |     Exam *exam_tail;
+      |           ^~~~~~~~~
+MY_HEADER_FILES/Master.h:8:10: warning:   ‘bool Master::loggedin’ [-Wreorder]
+    8 |     bool loggedin;
+      |          ^~~~~~~~
+MY_HEADER_FILES/Master.h:17:5: warning:   when initialized here [-Wreorder]
+   17 |     Master() : COURSE_COURSES(nullptr), course_count(0), exam_head(nullptr), exam_tail(nullptr), loggedin(false) {}
+      |     ^~~~~~
+In file included from MY_SOURCE_FILES/Master.cpp:1:
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Master()’:
+MY_HEADER_FILES/Master.h:15:11: warning: ‘Master::exam_tail’ will be initialized after [-Wreorder]
+   15 |     Exam *exam_tail;
+      |           ^~~~~~~~~
+MY_HEADER_FILES/Master.h:8:10: warning:   ‘bool Master::loggedin’ [-Wreorder]
+    8 |     bool loggedin;
+      |          ^~~~~~~~
+MY_HEADER_FILES/Master.h:17:5: warning:   when initialized here [-Wreorder]
+   17 |     Master() : COURSE_COURSES(nullptr), course_count(0), exam_head(nullptr), exam_tail(nullptr), loggedin(false) {}
+      |     ^~~~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Question::Question()’:
+MY_HEADER_FILES/Master.h:95:13: warning: ‘Master::Exam::Question::Question_number’ will be initialized after [-Wreorder]
+   95 |         int Question_number;
+      |             ^~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:79:15: warning:   ‘float Master::Exam::Question::Answer’ [-Wreorder]
+   79 |         float Answer;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Master.h:86:14: warning: ‘Master::Exam::Question::long_answer_check’ will be initialized after [-Wreorder]
+   86 |         bool long_answer_check;
+      |              ^~~~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:83:17: warning:   ‘std::string* Master::Exam::Question::four_option’ [-Wreorder]
+   83 |         string *four_option;
+      |                 ^~~~~~~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Question::Question()’:
+MY_HEADER_FILES/Master.h:95:13: warning: ‘Master::Exam::Question::Question_number’ will be initialized after [-Wreorder]
+   95 |         int Question_number;
+      |             ^~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:79:15: warning:   ‘float Master::Exam::Question::Answer’ [-Wreorder]
+   79 |         float Answer;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Master.h:86:14: warning: ‘Master::Exam::Question::long_answer_check’ will be initialized after [-Wreorder]
+   86 |         bool long_answer_check;
+      |              ^~~~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:83:17: warning:   ‘std::string* Master::Exam::Question::four_option’ [-Wreorder]
+   83 |         string *four_option;
+      |                 ^~~~~~~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Exam(Master*)’:
+MY_HEADER_FILES/Master.h:149:11: warning: ‘Master::Exam::next’ will be initialized after [-Wreorder]
+  149 |     Exam *next;
+      |           ^~~~
+MY_HEADER_FILES/Master.h:147:15: warning:   ‘Master::Exam::Question* Master::Exam::q_head’ [-Wreorder]
+  147 |     Question *q_head;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Master.h:148:15: warning: ‘Master::Exam::q_tail’ will be initialized after [-Wreorder]
+  148 |     Question *q_tail;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:50:13: warning:   ‘Master* Master::Exam::parent’ [-Wreorder]
+   50 |     Master *parent;
+      |             ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Question::Question()’:
+MY_HEADER_FILES/Master.h:95:13: warning: ‘Master::Exam::Question::Question_number’ will be initialized after [-Wreorder]
+   95 |         int Question_number;
+      |             ^~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:79:15: warning:   ‘float Master::Exam::Question::Answer’ [-Wreorder]
+   79 |         float Answer;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Master.h:86:14: warning: ‘Master::Exam::Question::long_answer_check’ will be initialized after [-Wreorder]
+   86 |         bool long_answer_check;
+      |              ^~~~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:83:17: warning:   ‘std::string* Master::Exam::Question::four_option’ [-Wreorder]
+   83 |         string *four_option;
+      |                 ^~~~~~~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Student.h: In constructor ‘Student::Exam_S::Exam_S()’:
+MY_HEADER_FILES/Student.h:23:17: warning: ‘Student::Exam_S::next’ will be initialized after [-Wreorder]
+   23 |         Exam_S *next;
+      |                 ^~~~
+MY_HEADER_FILES/Student.h:17:15: warning:   ‘float Student::Exam_S::exam_grade’ [-Wreorder]
+   17 |         float exam_grade;
+      |               ^~~~~~~~~~
+MY_HEADER_FILES/Student.h:28:9: warning:   when initialized here [-Wreorder]
+   28 |         Exam_S() : next(nullptr), exam_grade(-1) {}
+      |         ^~~~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Question::Question()’:
+MY_HEADER_FILES/Master.h:95:13: warning: ‘Master::Exam::Question::Question_number’ will be initialized after [-Wreorder]
+   95 |         int Question_number;
+      |             ^~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:79:15: warning:   ‘float Master::Exam::Question::Answer’ [-Wreorder]
+   79 |         float Answer;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Master.h:86:14: warning: ‘Master::Exam::Question::long_answer_check’ will be initialized after [-Wreorder]
+   86 |         bool long_answer_check;
+      |              ^~~~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:83:17: warning:   ‘std::string* Master::Exam::Question::four_option’ [-Wreorder]
+   83 |         string *four_option;
+      |                 ^~~~~~~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Exam(Master*)’:
+MY_HEADER_FILES/Master.h:149:11: warning: ‘Master::Exam::next’ will be initialized after [-Wreorder]
+  149 |     Exam *next;
+      |           ^~~~
+MY_HEADER_FILES/Master.h:147:15: warning:   ‘Master::Exam::Question* Master::Exam::q_head’ [-Wreorder]
+  147 |     Question *q_head;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Master.h:148:15: warning: ‘Master::Exam::q_tail’ will be initialized after [-Wreorder]
+  148 |     Question *q_tail;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:50:13: warning:   ‘Master* Master::Exam::parent’ [-Wreorder]
+   50 |     Master *parent;
+      |             ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Question::Question()’:
+MY_HEADER_FILES/Master.h:95:13: warning: ‘Master::Exam::Question::Question_number’ will be initialized after [-Wreorder]
+   95 |         int Question_number;
+      |             ^~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:79:15: warning:   ‘float Master::Exam::Question::Answer’ [-Wreorder]
+   79 |         float Answer;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Master.h:86:14: warning: ‘Master::Exam::Question::long_answer_check’ will be initialized after [-Wreorder]
+   86 |         bool long_answer_check;
+      |              ^~~~~~~~~~~~~~~~~
+MY_HEADER_FILES/Master.h:83:17: warning:   ‘std::string* Master::Exam::Question::four_option’ [-Wreorder]
+   83 |         string *four_option;
+      |                 ^~~~~~~~~~~
+MY_HEADER_FILES/Master.h:97:9: warning:   when initialized here [-Wreorder]
+   97 |         Question() : next(nullptr), prev(nullptr), Question_number(0), Answer(0.0),
+      |         ^~~~~~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Exam(Master*)’:
+MY_HEADER_FILES/Master.h:149:11: warning: ‘Master::Exam::next’ will be initialized after [-Wreorder]
+  149 |     Exam *next;
+      |           ^~~~
+MY_HEADER_FILES/Master.h:147:15: warning:   ‘Master::Exam::Question* Master::Exam::q_head’ [-Wreorder]
+  147 |     Question *q_head;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Master.h:148:15: warning: ‘Master::Exam::q_tail’ will be initialized after [-Wreorder]
+  148 |     Question *q_tail;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:50:13: warning:   ‘Master* Master::Exam::parent’ [-Wreorder]
+   50 |     Master *parent;
+      |             ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Student.h: In constructor ‘Student::Exam_S::Exam_S()’:
+MY_HEADER_FILES/Student.h:23:17: warning: ‘Student::Exam_S::next’ will be initialized after [-Wreorder]
+   23 |         Exam_S *next;
+      |                 ^~~~
+MY_HEADER_FILES/Student.h:17:15: warning:   ‘float Student::Exam_S::exam_grade’ [-Wreorder]
+   17 |         float exam_grade;
+      |               ^~~~~~~~~~
+MY_HEADER_FILES/Student.h:28:9: warning:   when initialized here [-Wreorder]
+   28 |         Exam_S() : next(nullptr), exam_grade(-1) {}
+      |         ^~~~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Exam(Master*)’:
+MY_HEADER_FILES/Master.h:149:11: warning: ‘Master::Exam::next’ will be initialized after [-Wreorder]
+  149 |     Exam *next;
+      |           ^~~~
+MY_HEADER_FILES/Master.h:147:15: warning:   ‘Master::Exam::Question* Master::Exam::q_head’ [-Wreorder]
+  147 |     Question *q_head;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Master.h:148:15: warning: ‘Master::Exam::q_tail’ will be initialized after [-Wreorder]
+  148 |     Question *q_tail;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:50:13: warning:   ‘Master* Master::Exam::parent’ [-Wreorder]
+   50 |     Master *parent;
+      |             ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Master.h: In constructor ‘Master::Exam::Exam(Master*)’:
+MY_HEADER_FILES/Master.h:149:11: warning: ‘Master::Exam::next’ will be initialized after [-Wreorder]
+  149 |     Exam *next;
+      |           ^~~~
+MY_HEADER_FILES/Master.h:147:15: warning:   ‘Master::Exam::Question* Master::Exam::q_head’ [-Wreorder]
+  147 |     Question *q_head;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Master.h:148:15: warning: ‘Master::Exam::q_tail’ will be initialized after [-Wreorder]
+  148 |     Question *q_tail;
+      |               ^~~~~~
+MY_HEADER_FILES/Master.h:50:13: warning:   ‘Master* Master::Exam::parent’ [-Wreorder]
+   50 |     Master *parent;
+      |             ^~~~~~
+MY_HEADER_FILES/Master.h:151:5: warning:   when initialized here [-Wreorder]
+  151 |     Exam(Master *p) : next(nullptr), q_head(new Question()), q_tail(new Question()), parent(p)
+      |     ^~~~
+MY_HEADER_FILES/Student.h: In constructor ‘Student::Exam_S::Exam_S()’:
+MY_HEADER_FILES/Student.h:23:17: warning: ‘Student::Exam_S::next’ will be initialized after [-Wreorder]
+   23 |         Exam_S *next;
+      |                 ^~~~
+MY_HEADER_FILES/Student.h:17:15: warning:   ‘float Student::Exam_S::exam_grade’ [-Wreorder]
+   17 |         float exam_grade;
+      |               ^~~~~~~~~~
+MY_HEADER_FILES/Student.h:28:9: warning:   when initialized here [-Wreorder]
+   28 |         Exam_S() : next(nullptr), exam_grade(-1) {}
+      |         ^~~~~~
+MY_SOURCE_FILES/Academy.cpp: In member function ‘void Academy_ILIA_Info::loadFromFile(const std::string&)’:
+MY_SOURCE_FILES/Academy.cpp:174:65: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  174 |                     for (int i = 0; i < course_count && (i + 6) < parts.size(); i++)
+      |                                                         ~~~~~~~~^~~~~~~~~~~~~~
+MY_HEADER_FILES/Student.h: In constructor ‘Student::Exam_S::Exam_S()’:
+MY_HEADER_FILES/Student.h:23:17: warning: ‘Student::Exam_S::next’ will be initialized after [-Wreorder]
+   23 |         Exam_S *next;
+      |                 ^~~~
+MY_HEADER_FILES/Student.h:17:15: warning:   ‘float Student::Exam_S::exam_grade’ [-Wreorder]
+   17 |         float exam_grade;
+      |               ^~~~~~~~~~
+MY_HEADER_FILES/Student.h:28:9: warning:   when initialized here [-Wreorder]
+   28 |         Exam_S() : next(nullptr), exam_grade(-1) {}
+      |         ^~~~~~
+MY_HEADER_FILES/Master.h: In copy constructor ‘Master::Master(const Master&)’:
+MY_HEADER_FILES/Master.h:15:11: warning: ‘Master::exam_tail’ will be initialized after [-Wreorder]
+   15 |     Exam *exam_tail;
+      |           ^~~~~~~~~
+MY_HEADER_FILES/Master.h:9:13: warning:   ‘std::string* Master::COURSE_COURSES’ [-Wreorder]
+    9 |     string *COURSE_COURSES;
+      |             ^~~~~~~~~~~~~~
+MY_SOURCE_FILES/Master.cpp:42:1: warning:   when initialized here [-Wreorder]
+   42 | Master::Master(const Master &other) : University(), loggedin(other.loggedin), course_count(other.course_count),
+      | ^~~~~~
+MY_SOURCE_FILES/Academy.cpp:263:72: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  263 |                                     for (int i = 0; i < 4 && (idx + i) < qparts.size() - 1; i++)
+      |                                                              ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+MY_SOURCE_FILES/Master.cpp: In static member function ‘static Master* Master::deserialize(std::ifstream&)’:
+MY_SOURCE_FILES/Master.cpp:185:47: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  185 |     for (int i = 0; i < course_count && i + 6 < parts.size(); i++)
+      |                                         ~~~~~~^~~~~~~~~~~~~~
+MY_SOURCE_FILES/Commands.cpp: In function ‘bool handle_four_option_question(Master::Exam::Question*, Info*, Master::Exam*)’:
+MY_SOURCE_FILES/Commands.cpp:472:11: warning: unused variable ‘pos_grade’ [-Wunused-variable]
+  472 |     float pos_grade = 0, neg_grade = 0;
+      |           ^~~~~~~~~
+MY_SOURCE_FILES/Commands.cpp:472:26: warning: unused variable ‘neg_grade’ [-Wunused-variable]
+  472 |     float pos_grade = 0, neg_grade = 0;
+      |                          ^~~~~~~~~
+MY_SOURCE_FILES/Commands.cpp: In function ‘bool handle_short_answer_question(Master::Exam::Question*, Info*, Master::Exam*)’:
+MY_SOURCE_FILES/Commands.cpp:567:11: warning: unused variable ‘pos_grade’ [-Wunused-variable]
+  567 |     float pos_grade = 0, neg_grade = 0;
+      |           ^~~~~~~~~
+MY_SOURCE_FILES/Commands.cpp:567:26: warning: unused variable ‘neg_grade’ [-Wunused-variable]
+  567 |     float pos_grade = 0, neg_grade = 0;
+      |                          ^~~~~~~~~
+MY_SOURCE_FILES/Master.cpp: In static member function ‘static Master::Exam* Master::Exam::deserialize(Master*, std::ifstream&)’:
+MY_SOURCE_FILES/Master.cpp:403:54: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  403 |                     for (int i = 0; i < 4 && idx + i < qparts.size() - 1; i++)
+      |                                              ~~~~~~~~^~~~~~~~~~~~~~~~~~~
+MY_SOURCE_FILES/Commands.cpp: In function ‘bool handle_long_answer_question(Master::Exam::Question*, Info*, Master::Exam*)’:
+MY_SOURCE_FILES/Commands.cpp:655:11: warning: unused variable ‘pos_grade’ [-Wunused-variable]
+  655 |     float pos_grade = 0;
+      |           ^~~~~~~~~
+MY_SOURCE_FILES/Master.cpp: In member function ‘void Master::Exam::show_report()’:
+MY_SOURCE_FILES/Master.cpp:486:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<float>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  486 |     for (int i = 0; i < report_grade.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~
+MY_SOURCE_FILES/Commands.cpp: In function ‘void view_specific_exam(Master::Exam*, const std::string&, Info*)’:
+MY_SOURCE_FILES/Commands.cpp:945:82: warning: unused parameter ‘Current_User’ [-Wunused-parameter]
+  945 | void view_specific_exam(Master::Exam *exam_head, const string &exam_input, Info *Current_User)
+      |                                                                            ~~~~~~^~~~~~~~~~~~
+MY_SOURCE_FILES/Master.cpp: In member function ‘void Master::Exam::give_min_max_rank(std::string)’:
+MY_SOURCE_FILES/Master.cpp:609:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<float>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  609 |     for (int i = 0; i < report_grade.size(); i++) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~
+MY_SOURCE_FILES/Master.cpp:605:9: warning: variable ‘index_min’ set but not used [-Wunused-but-set-variable]
+  605 |     int index_min = 0;
+      |         ^~~~~~~~~
+MY_SOURCE_FILES/Master.cpp:607:9: warning: variable ‘index_max’ set but not used [-Wunused-but-set-variable]
+  607 |     int index_max = 0;
+      |         ^~~~~~~~~
+MY_SOURCE_FILES/Commands.cpp: In function ‘Student::Exam_S* find_exam_to_participate(Academy_ILIA_Info&, Info*)’:
+MY_SOURCE_FILES/Commands.cpp:1085:62: warning: unused parameter ‘AIinfo’ [-Wunused-parameter]
+ 1085 | Student::Exam_S *find_exam_to_participate(Academy_ILIA_Info &AIinfo, Info *Current_User)
+      |                                           ~~~~~~~~~~~~~~~~~~~^~~~~~
+MY_SOURCE_FILES/Master.cpp: In member function ‘int Master::Exam::Question::find_Id(std::string)’:
+MY_SOURCE_FILES/Master.cpp:661:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  661 |     for (int i = 0; i < Ids.size(); i++)
+      |                     ~~^~~~~~~~~~~~
+MY_SOURCE_FILES/Master.cpp: In member function ‘void Master::Exam::Question::show_L_Q_A()’:
+MY_SOURCE_FILES/Master.cpp:728:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  728 |         for (int i = 0; i < long_answers.size(); i++)
+      |                         ~~^~~~~~~~~~~~~~~~~~~~~
+MY_SOURCE_FILES/Master.cpp: In static member function ‘static Master::Exam::Question* Master::Exam::Question::deserialize(std::ifstream&)’:
+MY_SOURCE_FILES/Master.cpp:857:42: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  857 |         for (int i = 0; i < 4 && idx + i < parts.size() - 1; i++)
+      |                                  ~~~~~~~~^~~~~~~~~~~~~~~~~~
